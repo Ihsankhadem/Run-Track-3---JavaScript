@@ -1,0 +1,19 @@
+
+*{
+margin: 0;
+padding: 0;
+}
+
+body {
+  min-height: 4096px; /* taille énorme pour forcer le scroll */
+  margin: 0;
+}
+
+#barre{
+position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;   
+  height: 50px;  
+  background: linear-gradient(to right, rgba(173, 44, 44, 0.61), rgba(80, 173, 44, 0.61)); 
+}
